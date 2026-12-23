@@ -7,8 +7,8 @@ if (-not [Environment]::Is64BitOperatingSystem) {
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url            = 'https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-gui/release/1.8.0/Tokcos%20Work-1.8.0-x64.exe'
-  checksum       = '728de11d1a844d560a8fac518b034ea3a858668c58076b8a4c7c688fe07873a9'
+  url            = 'https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-gui/release/1.8.2/Tokcos%20Work-1.8.2-x64.exe'
+  checksum       = 'd6de9444df69c5c5346e949ac895cfa814a5c65da50af91d8bfba5f7a0bf73a6'
   checksumType   = 'sha256'
   silentArgs     = '/S'
   validExitCodes = @(0)
