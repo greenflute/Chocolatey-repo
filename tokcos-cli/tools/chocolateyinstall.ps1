@@ -8,8 +8,8 @@ $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
-  url            = 'https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-cli/release/2.1.9/tokcos-cli-win32-x64.zip'
-  checksum       = '6a6a8afa0af63a3a061341f2ae774c31c9c4c8b73631d72d11afae82882c9f3c'
+  url            = 'https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-cli/release/2.1.11/tokcos-cli-win32-x64.zip'
+  checksum       = 'd3fffbec22d809c8fc144196445a1a6029014c3c63f5c110187642d6c31524cb'
   checksumType   = 'sha256'
 }
 
