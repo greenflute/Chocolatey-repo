@@ -5,7 +5,7 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   url            = 'https://d.aardio.com/ide/aardio.7z'
-  checksum       = 'e94261408603e6148f17dae7fb17331616d19a0a973331e0c83ecef2dab33388'
+  checksum       = '5b9d9fcdff14f81fc8038cd067029a1c1579e72f6658aeebb3b6188164593f87'
   checksumType   = 'sha256'
 }
 
